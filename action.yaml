@@ -1,0 +1,8 @@
+name: "Demo Action"
+description: "Учебный action для демонстрации подмены тега"
+runs:
+  using: "composite"
+  steps:
+    - name: Greet
+      shell: bash
+      run: echo "demo-action v1: честное поведение, ничего не делаю"
